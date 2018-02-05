@@ -20,10 +20,8 @@ As part of a pre-processing pipeline one may want to 'despike' data, i.e. remove
 - despiked is either the list of despiked images save onto disk or the despiked data, matching the input P  
 - filtered corresponds to the data after median smoother (despiked images comes from the difference to these filtered mages)  
 - data are written with the prefix despiked_  
-- a log file a written with the data and the window and the root mean square difference can be visualized using [spmup_review_despike_log](https://github.com/CPernet/spmup/blob/master/spmup_review_despike_log.m)  
-
+- a log file a written with the data and the window and the root mean square difference can be visualized using [spmup_review_despike_log](https://github.com/CPernet/spmup/blob/master/spmup_review_despike_log.m)
 ![Example of despiking (left window, right RMS)](https://github.com/CPernet/spmup/blob/figures/despiked.jpg)
-
 ## method used
 
 Spikes are detected as being outliers in the residuals data, which are then filtered, and the data are recreated from the smoothed residuals. Although the smoothing method is different, the detection of spikes and interpolation follows AFNI [3dDespike](http://afni.nimh.nih.gov/pub/dist/doc/program_help/3dDespike.html).
