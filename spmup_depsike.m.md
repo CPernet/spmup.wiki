@@ -22,7 +22,7 @@ As part of a pre-processing pipeline one may want to 'despike' data, i.e. remove
 - data are written with the prefix despiked_  
 - a log file a written with the data and the window and the root mean square difference can be visualized using [spmup_review_despike_log](https://github.com/CPernet/spmup/blob/master/spmup_review_despike_log.m)  
 
-
+![Example of despiking (left window, right RMS)](https://github.com/CPernet/spmup/blob/figures/despiked.jpg)
 
 ## method used
 
