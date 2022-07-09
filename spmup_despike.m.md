@@ -30,9 +30,9 @@ flags = struct('auto_mask','on','method','median','savelog','on');
 - despiked is either the list of despiked images saved onto disk or the despiked data matrix, matching the input P.  
 - filtered corresponds to the data after median smoother (despiked images comes from the difference to these filtered mages), again as images saved onto disk or as a data matrix, matching the input P.  
 - data are written with the prefix despiked i.e. `despiked_*.nii`. 
-- spmup_despike_log reports on the flags used, as well as summary statistics of the window sizes if autocorrelation was used (min. [model](https://en.wikipedia.org/wiki/Mode_(statistics)) max.), and of the root mean square difference between the observed and despiked data (min. [model](https://en.wikipedia.org/wiki/Mode_(statistics)) max.).
+- spmup_despike_log reports on the flags used, as well as summary statistics of the window sizes if autocorrelation was used (min. [model](https://en.wikipedia.org/wiki/Mode_(statistics)) max.), and of the root mean square difference between the observed and despiked data (min. [model](https://en.wikipedia.org/wiki/Mode_(statistics)) max.). The coordinate of the maximum and time courses of observed and computed data are also returned for a quick plot.
 
-The window parameter values (if based autocorrelation) and RMS are also saved as volumes (`DespikeSmoothingWindow.nii` & `DespikeRMS.nii`) allowing to easily QC the despiking process. 
+The percentage of time points changed and the RMS are also saved as volumes (`*rec-despikedPercentChange.nii` & `rec-despikedRMS.nii`) allowing to easily QC the despiking process. 
 
 ## Method
 
