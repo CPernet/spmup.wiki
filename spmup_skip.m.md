@@ -11,7 +11,7 @@ fmri_out = spmup_skip(fmri_in,'bids_derivatives','on');
 fmri_out = spmup_skip(fmri_in,'bids_derivatives','off', 'rename',fullfile(mypath,[myname '.nii'])};
 ```
 
-If called with no input, the user is prompted. Input `fmri_in` is the 4D volume name and `n` is the number of initial volumes to remove (could be indicated in the json key `NumberOfVolumesDiscardedByScanner`).  
+If called with no input, the user is prompted. Input `fmri_in` is the 4D volume name and `n` is the number of initial volumes to remove.  
 
 ## Options
 
