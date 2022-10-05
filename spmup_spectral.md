@@ -12,7 +12,7 @@
 ```
 If called with no input, the user is prompted. `P` is the 3D volumes / 4D volume name.
 
-Options
+## Options
 
 It is possible to mask a binary mask `M`, overwise one is computed using [spmup_auto_mask](https://github.com/CPernet/spmup/blob/master/utilities/spmup_auto_mask.m). Finally, a `figure` can be generated.
 
