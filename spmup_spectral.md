@@ -16,4 +16,9 @@ If called with no input, the user is prompted. `P` is the 3D volumes / 4D volume
 
 It is possible to mask a binary mask `M`, overwise one is computed using [spmup_auto_mask](https://github.com/CPernet/spmup/blob/master/utilities/spmup_auto_mask.m). Finally, a `figure` can be generated.
 
+## Outputs
+
+`f` is the average frequency power for each image and slice
+`outliers` is a binary flagging outliers per volume and slice over the averaged frequencies
+
 
