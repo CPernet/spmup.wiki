@@ -8,3 +8,8 @@
 [f,outliers] = spmup_spectral(P,M)
 [f,outliers] = spmup_spectral(P,M,'figure','on/save/off')
 ```
+Usage
+
+
+Options
+
